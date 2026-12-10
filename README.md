@@ -1,5 +1,7 @@
 # Heart Disease Risk Prediction
 
+Live Demo: https://human-heart-disease-risk-prediction.streamlit.app/
+
 A machine learning model that estimates heart disease risk from 13 routine medical measurements, with a Streamlit app to try it.
 
 > **Disclaimer:** This is a learning project. It is not a medical device and must not be used for diagnosis.
