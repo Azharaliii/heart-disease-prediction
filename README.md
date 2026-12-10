@@ -1,4 +1,4 @@
-# Heart Disease Prediction
+# Heart Disease Risk Prediction
 
 A machine learning model that estimates heart disease risk from 13 routine medical measurements, with a Streamlit app to try it.
 
@@ -41,14 +41,5 @@ For the notebook (`ml-lab-project.ipynb`), also run `pip install matplotlib seab
 - `app.py`: Streamlit app (needs `heart_model.pkl`)
 - `heart_model.pkl` / `heart_model.joblib`: saved model
 
-## Limitations
 
-Small dataset, so scores are only estimates. Data is not representative of every population (including Pakistan). A "lower risk" result does not rule out heart disease.
 
-## Contributing
-
-Fork, create a branch, make your change, open a Pull Request. Ideas: XGBoost/LightGBM, SHAP explanations, unit tests, deployment.
-
-## Author
-
-Azhar Ali Soomro ([@Azharaliii](https://github.com/Azharaliii))
