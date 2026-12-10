@@ -46,3 +46,6 @@ For the notebook (`ml-lab-project.ipynb`), also run `pip install matplotlib seab
 <img width="1841" height="764" alt="image" src="https://github.com/user-attachments/assets/06e90c2f-dbbd-4fb2-a25b-b43ef7f2d356" />
 
 
+## Created by 
+### Name : Azhar Ali  | cms id :023-24-0521
+### Name : Arshad Ali  | cms id :023-24-0029
