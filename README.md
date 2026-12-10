@@ -40,8 +40,9 @@ For the notebook (`ml-lab-project.ipynb`), also run `pip install matplotlib seab
 - `ml-lab-project.ipynb`: EDA, models, tuning, evaluation
 - `app.py`: Streamlit app (needs `heart_model.pkl`)
 - `heart_model.pkl` / `heart_model.joblib`: saved model
+<img width="1845" height="872" alt="image" src="https://github.com/user-attachments/assets/2aaef3d2-54f7-46b3-bc0c-ed1ea1f40abc" />
+<img width="1648" height="779" alt="image" src="https://github.com/user-attachments/assets/7e66a076-9287-43bf-ae7f-e383da49c537" />
+<img width="1744" height="813" alt="image" src="https://github.com/user-attachments/assets/0721dbd8-efb1-4984-a1e3-f7636fffe9b3" />
+<img width="1841" height="764" alt="image" src="https://github.com/user-attachments/assets/06e90c2f-dbbd-4fb2-a25b-b43ef7f2d356" />
 
-<img width="879" height="787" alt="image" src="https://github.com/user-attachments/assets/f1215e07-12af-4d42-adec-2ca72a0b8336" />
-
-<img width="866" height="743" alt="image" src="https://github.com/user-attachments/assets/f90ce046-4f8c-40ab-b83a-c47f02ad2dab" />
 
